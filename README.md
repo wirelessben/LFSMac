@@ -33,7 +33,7 @@ Now re-run the docker hello world command and it should work.
 
 We need to use docker to build the linux from scratch because the build tools that come with Mac are not great for building linux. It also containerises the build so that it doesn't mess up your Mac.
 
-First we need to build the docker image. Go to your documents and make a folder called `docker-lfs` in here make another folder called `Dockerfile` and copy the following into it:
+First we need to build the docker image. Go to your documents and make a folder called `docker-lfs` in here make another file called `Dockerfile` and copy the following into it:
 
 ```dockerfile
 FROM debian:latest
